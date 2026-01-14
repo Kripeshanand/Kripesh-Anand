@@ -1,28 +1,46 @@
-<h1 align="center">Hi 👋, I'm Kripesh anand</h1>
-<h3 align="center">Passionate Data Analyst turning raw data into meaningful insights.</h3>
+<h1 align="center">Hi 👋, I'm Kripesh Anand</h1>
+<h3 align="center">Data Analyst | Python • SQL • Power BI</h3>
 
-- 🔭 I’m currently working on [End-to-End Data Analytics Projects (Python, SQL, Power BI)](https://github.com/Kripeshanand)
+---
 
-- 🌱 I’m currently learning **Advanced SQL, Power BI DAX, Time Series Forecasting (Prophet)**
+Data Analyst with hands-on experience in Python and Power BI, currently working at Tata Elxsi on vehicle fuel performance analysis for a Tier-1 automotive client. Skilled in data cleaning, KPI analysis, segmentation, and business dashboarding. Passionate about transforming data into actionable insights.
 
-- 👯 I’m looking to collaborate on [Data Analysis & Business Intelligence Projects](https://github.com/Kripeshanand)
+---
 
-- 🤝 I’m looking for help with [Advanced Forecasting & Real-World Business Case Studies](https://github.com/Kripeshanand)
+🔭 **Currently working on**  
+Vehicle Fuel Performance & Business Analytics Projects  
 
-- 👨‍💻 All of my projects are available at [https://github.com/Kripeshanand](https://github.com/Kripeshanand)
+👯 **Looking to collaborate on**  
+Data Analytics, BI & Dashboarding Projects  
 
-- 💬 Ask me about **Data Cleaning, EDA, Python (Pandas), Power BI Dashboards**
+🌱 **Currently learning**  
+Advanced SQL, Power BI DAX, Time Series Forecasting  
 
-- 📫 How to reach me **kripeshanand1@gmail.com**
+💬 **Ask me about**  
+Python (Pandas), EDA, KPI Analysis, Power BI  
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/kripesh anand" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kripesh anand" height="30" width="40" /></a>
+📫 **Reach me at**  
+your-email@gmail.com  
+
+---
+
+### 🧰 Tools & Technologies
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=kripeshanand&show_icons=true&locale=en&layout=compact" alt="kripeshanand" /></p>
+📊 **Featured Projects**
+- Ecommerce Customer Segmentation & Revenue Analytics  
+- Ride-Hailing Revenue Forecasting & BI Dashboard  
+- Employee Compensation Analysis using SQL  
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kripeshanand&" alt="kripeshanand" /></p>
+---
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=kripeshanand&show_icons=true&theme=tokyonight"/>
+</p>
